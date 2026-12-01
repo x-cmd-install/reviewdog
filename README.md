@@ -26,13 +26,13 @@ Total: **29,044** lines of code across **171** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **6.5 / 10**
+Overall score: **7.5 / 10**
 
 Lowest-scoring checks:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Pinned-Dependencies** (1/10) — dependency not pinned by hash detected -- score normalized to 1
 - **Fuzzing** (0/10) — project is not fuzzed
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.21.3` (2026-11-07)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-12-01
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 9,781 · **Forks**: 518 · **Open issues**: 335 · **Contributors**: 177
+- **Stars**: 9,782 · **Forks**: 519 · **Open issues**: 335 · **Contributors**: 177
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 2446 · **Open PRs**: 11 · **Closed issues**: 218 · **Open issues**: 117 · **Commits**: 6234
+- **Releases**: 47 · **Merged PRs**: 2447 · **Open PRs**: 12 · **Closed issues**: 218 · **Open issues**: 117 · **Commits**: 6236
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 73 | 1 | 1 | 0 | 74 |
-| last60d | 2026-10-01 | 1 | 154 | 5 | 3 | 0 | 167 |
-| 90d | 2026-09-01 | 3 | 224 | 7 | 9 | 1 | 260 |
-| last180d | 2026-06-03 | 3 | 356 | 9 | 10 | 1 | 409 |
-| 360d | 2025-12-05 | 3 | 605 | 9 | 13 | 3 | 673 |
-| last720d | 2024-12-10 | 4 | 931 | 10 | 22 | 11 | 2046 |
+| 30d | 2026-11-01 | 1 | 73 | 2 | 0 | 0 | 75 |
+| last60d | 2026-10-02 | 1 | 153 | 6 | 3 | 0 | 168 |
+| 90d | 2026-09-02 | 3 | 220 | 8 | 9 | 1 | 261 |
+| last180d | 2026-06-04 | 3 | 356 | 10 | 10 | 1 | 410 |
+| 360d | 2025-12-06 | 3 | 604 | 10 | 13 | 3 | 674 |
+| last720d | 2024-12-11 | 4 | 932 | 11 | 22 | 11 | 2046 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for reviewdog lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:35:35Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:10:17Z._

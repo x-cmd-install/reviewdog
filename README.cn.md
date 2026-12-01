@@ -26,13 +26,13 @@ x install reviewdog
 
 ## OpenSSF Scorecard 评分
 
-总评分: **6.5 / 10**
+总评分: **7.5 / 10**
 
 评分最低的几项:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Pinned-Dependencies** (1/10) — dependency not pinned by hash detected -- score normalized to 1
 - **Fuzzing** (0/10) — project is not fuzzed
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install reviewdog
 ## 发布
 
 - **最新版本**: `v0.21.3` (2026-11-07)
-- **最近提交**: 2026-11-29
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 10 个
 
 ## 流行度
 
-- **Star**: 9,781 · **Fork**: 518 · **开放 issue**: 335 · **贡献者**: 177
+- **Star**: 9,782 · **Fork**: 519 · **开放 issue**: 335 · **贡献者**: 177
 
 ## 累计统计
 
-- **发布数**: 47 · **已合并 PR**: 2446 · **开放 PR**: 11 · **已关闭 issue**: 218 · **开放 issue**: 117 · **提交数**: 6234
+- **发布数**: 47 · **已合并 PR**: 2447 · **开放 PR**: 12 · **已关闭 issue**: 218 · **开放 issue**: 117 · **提交数**: 6236
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 73 | 1 | 1 | 0 | 74 |
-| last60d | 2026-10-01 | 1 | 154 | 5 | 3 | 0 | 167 |
-| 90d | 2026-09-01 | 3 | 224 | 7 | 9 | 1 | 260 |
-| last180d | 2026-06-03 | 3 | 356 | 9 | 10 | 1 | 409 |
-| 360d | 2025-12-05 | 3 | 605 | 9 | 13 | 3 | 673 |
-| last720d | 2024-12-10 | 4 | 931 | 10 | 22 | 11 | 2046 |
+| 30d | 2026-11-01 | 1 | 73 | 2 | 0 | 0 | 75 |
+| last60d | 2026-10-02 | 1 | 153 | 6 | 3 | 0 | 168 |
+| 90d | 2026-09-02 | 3 | 220 | 8 | 9 | 1 | 261 |
+| last180d | 2026-06-04 | 3 | 356 | 10 | 10 | 1 | 410 |
+| 360d | 2025-12-06 | 3 | 604 | 10 | 13 | 3 | 674 |
+| last720d | 2024-12-11 | 4 | 932 | 11 | 22 | 11 | 2046 |
 
 ## Release 资产
 
@@ -89,4 +89,4 @@ reviewdog 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T10:35:36Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T19:10:18Z._
