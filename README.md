@@ -14,11 +14,11 @@ x install reviewdog
 
 ## Code insight
 
-Total: **29,044** lines of code across **171** files in the top 5 languages.
+Total: **29,061** lines of code across **171** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 19,544 | 1,834 | 1,925 | 128 |
+| Go | 19,561 | 1,834 | 1,926 | 128 |
 | Json | 8,766 | 0 | 0 | 31 |
 | Sh | 484 | 44 | 48 | 4 |
 | Html | 145 | 4 | 23 | 6 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.21.3` (2026-11-07)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-12
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 9,797 · **Forks**: 520 · **Open issues**: 335 · **Contributors**: 177
+- **Stars**: 9,798 · **Forks**: 520 · **Open issues**: 335 · **Contributors**: 178
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 2471 · **Open PRs**: 17 · **Closed issues**: 218 · **Open issues**: 117 · **Commits**: 6284
+- **Releases**: 47 · **Merged PRs**: 2475 · **Open PRs**: 16 · **Closed issues**: 218 · **Open issues**: 117 · **Commits**: 6293
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 61 | 7 | 0 | 0 | 67 |
-| last60d | 2026-10-12 | 1 | 158 | 11 | 2 | 0 | 175 |
-| 90d | 2026-09-12 | 3 | 223 | 13 | 9 | 1 | 258 |
-| last180d | 2026-06-14 | 3 | 365 | 15 | 10 | 1 | 423 |
-| 360d | 2025-12-16 | 3 | 618 | 15 | 13 | 2 | 692 |
-| last720d | 2024-12-21 | 4 | 953 | 16 | 22 | 11 | 2088 |
+| 30d | 2026-11-12 | 0 | 62 | 6 | 0 | 0 | 72 |
+| last60d | 2026-10-13 | 1 | 159 | 10 | 2 | 0 | 180 |
+| 90d | 2026-09-13 | 3 | 222 | 12 | 9 | 1 | 263 |
+| last180d | 2026-06-15 | 3 | 369 | 14 | 10 | 1 | 428 |
+| 360d | 2025-12-17 | 3 | 620 | 14 | 13 | 2 | 697 |
+| last720d | 2024-12-22 | 4 | 957 | 15 | 22 | 11 | 2097 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for reviewdog lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:34:00Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:32:10Z._
