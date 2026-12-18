@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,804 · **Forks**: 521 · **Open issues**: 335 · **Contributors**: 178
+- **Stars**: 9,807 · **Forks**: 521 · **Open issues**: 335 · **Contributors**: 178
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 58 | 5 | 0 | 0 | 59 |
-| last60d | 2026-10-18 | 1 | 156 | 10 | 2 | 0 | 168 |
-| 90d | 2026-09-18 | 2 | 215 | 12 | 8 | 1 | 246 |
-| last180d | 2026-06-20 | 3 | 375 | 14 | 10 | 1 | 430 |
-| 360d | 2025-12-22 | 3 | 625 | 14 | 13 | 1 | 701 |
-| last720d | 2024-12-27 | 4 | 965 | 15 | 22 | 11 | 2113 |
+| 30d | 2026-11-18 | 0 | 54 | 5 | 0 | 0 | 59 |
+| last60d | 2026-10-19 | 1 | 155 | 10 | 2 | 0 | 168 |
+| 90d | 2026-09-19 | 1 | 210 | 12 | 8 | 1 | 246 |
+| last180d | 2026-06-21 | 3 | 371 | 14 | 10 | 1 | 430 |
+| 360d | 2025-12-23 | 3 | 625 | 14 | 13 | 1 | 701 |
+| last720d | 2024-12-28 | 4 | 965 | 15 | 22 | 11 | 2113 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for reviewdog lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T10:19:41Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:55:54Z._
