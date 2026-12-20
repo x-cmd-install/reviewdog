@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,811 · **Forks**: 522 · **Open issues**: 335 · **Contributors**: 178
+- **Stars**: 9,813 · **Forks**: 522 · **Open issues**: 335 · **Contributors**: 178
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 2488 · **Open PRs**: 18 · **Closed issues**: 218 · **Open issues**: 117 · **Commits**: 6319
+- **Releases**: 47 · **Merged PRs**: 2490 · **Open PRs**: 18 · **Closed issues**: 218 · **Open issues**: 117 · **Commits**: 6323
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 57 | 7 | 0 | 0 | 63 |
-| last60d | 2026-10-20 | 1 | 153 | 12 | 2 | 0 | 172 |
-| 90d | 2026-09-20 | 1 | 214 | 14 | 7 | 1 | 250 |
-| last180d | 2026-06-22 | 3 | 375 | 16 | 10 | 1 | 434 |
-| 360d | 2025-12-24 | 3 | 628 | 16 | 13 | 1 | 705 |
-| last720d | 2024-12-29 | 4 | 969 | 17 | 22 | 11 | 2121 |
+| 30d | 2026-11-20 | 0 | 53 | 7 | 0 | 0 | 65 |
+| last60d | 2026-10-21 | 1 | 149 | 12 | 2 | 0 | 174 |
+| 90d | 2026-09-21 | 1 | 215 | 13 | 7 | 1 | 252 |
+| last180d | 2026-06-23 | 3 | 376 | 16 | 10 | 1 | 436 |
+| 360d | 2025-12-25 | 3 | 630 | 16 | 13 | 1 | 707 |
+| last720d | 2024-12-30 | 4 | 971 | 17 | 22 | 11 | 2125 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for reviewdog lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:17:53Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T06:02:27Z._
