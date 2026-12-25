@@ -24,16 +24,6 @@ Total: **29,346** lines of code across **172** files in the top 5 languages.
 | Html | 145 | 4 | 23 | 6 |
 | Protobuf | 59 | 166 | 32 | 2 |
 
-## OpenSSF Scorecard
-
-Overall score: **7.5 / 10**
-
-Lowest-scoring checks:
-
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
-
 ## Source
 
 - **Upstream**: <https://github.com/reviewdog/reviewdog>
@@ -48,22 +38,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,829 · **Forks**: 522 · **Open issues**: 336 · **Contributors**: 180
+- **Stars**: 9,832 · **Forks**: 522 · **Open issues**: 336 · **Contributors**: 180
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 2502 · **Open PRs**: 15 · **Closed issues**: 218 · **Open issues**: 118 · **Commits**: 6351
+- **Releases**: 47 · **Merged PRs**: 2504 · **Open PRs**: 17 · **Closed issues**: 218 · **Open issues**: 118 · **Commits**: 6355
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 59 | 4 | 0 | 1 | 60 |
-| last60d | 2026-10-25 | 1 | 148 | 9 | 1 | 1 | 158 |
-| 90d | 2026-09-25 | 1 | 220 | 10 | 6 | 1 | 250 |
-| last180d | 2026-06-27 | 3 | 382 | 13 | 10 | 2 | 440 |
-| 360d | 2025-12-29 | 3 | 642 | 13 | 13 | 2 | 720 |
-| last720d | 2025-01-03 | 4 | 982 | 14 | 21 | 12 | 2153 |
+| 30d | 2026-11-25 | 0 | 60 | 6 | 0 | 1 | 62 |
+| last60d | 2026-10-26 | 1 | 149 | 11 | 1 | 1 | 160 |
+| 90d | 2026-09-26 | 1 | 222 | 12 | 6 | 1 | 252 |
+| last180d | 2026-06-28 | 3 | 384 | 15 | 10 | 2 | 442 |
+| 360d | 2025-12-30 | 3 | 644 | 15 | 13 | 2 | 722 |
+| last720d | 2025-01-04 | 4 | 983 | 16 | 20 | 12 | 2155 |
 
 ## Release assets
 
@@ -89,4 +79,4 @@ Install metadata for reviewdog lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:39:39Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:56:00Z._

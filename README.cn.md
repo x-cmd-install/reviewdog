@@ -24,16 +24,6 @@ x install reviewdog
 | Html | 145 | 4 | 23 | 6 |
 | Protobuf | 59 | 166 | 32 | 2 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **7.5 / 10**
-
-评分最低的几项:
-
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/reviewdog/reviewdog>
@@ -48,22 +38,22 @@ x install reviewdog
 
 ## 流行度
 
-- **Star**: 9,829 · **Fork**: 522 · **开放 issue**: 336 · **贡献者**: 180
+- **Star**: 9,832 · **Fork**: 522 · **开放 issue**: 336 · **贡献者**: 180
 
 ## 累计统计
 
-- **发布数**: 47 · **已合并 PR**: 2502 · **开放 PR**: 15 · **已关闭 issue**: 218 · **开放 issue**: 118 · **提交数**: 6351
+- **发布数**: 47 · **已合并 PR**: 2504 · **开放 PR**: 17 · **已关闭 issue**: 218 · **开放 issue**: 118 · **提交数**: 6355
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 59 | 4 | 0 | 1 | 60 |
-| last60d | 2026-10-25 | 1 | 148 | 9 | 1 | 1 | 158 |
-| 90d | 2026-09-25 | 1 | 220 | 10 | 6 | 1 | 250 |
-| last180d | 2026-06-27 | 3 | 382 | 13 | 10 | 2 | 440 |
-| 360d | 2025-12-29 | 3 | 642 | 13 | 13 | 2 | 720 |
-| last720d | 2025-01-03 | 4 | 982 | 14 | 21 | 12 | 2153 |
+| 30d | 2026-11-25 | 0 | 60 | 6 | 0 | 1 | 62 |
+| last60d | 2026-10-26 | 1 | 149 | 11 | 1 | 1 | 160 |
+| 90d | 2026-09-26 | 1 | 222 | 12 | 6 | 1 | 252 |
+| last180d | 2026-06-28 | 3 | 384 | 15 | 10 | 2 | 442 |
+| 360d | 2025-12-30 | 3 | 644 | 15 | 13 | 2 | 722 |
+| last720d | 2025-01-04 | 4 | 983 | 16 | 20 | 12 | 2155 |
 
 ## Release 资产
 
@@ -89,4 +79,4 @@ reviewdog 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:39:40Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T06:56:01Z._
