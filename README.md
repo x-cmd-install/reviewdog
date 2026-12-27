@@ -42,18 +42,18 @@ Total: **29,346** lines of code across **172** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 2504 · **Open PRs**: 18 · **Closed issues**: 218 · **Open issues**: 118 · **Commits**: 6355
+- **Releases**: 47 · **Merged PRs**: 2504 · **Open PRs**: 17 · **Closed issues**: 218 · **Open issues**: 118 · **Commits**: 6355
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 60 | 7 | 0 | 1 | 62 |
-| last60d | 2026-10-27 | 1 | 143 | 12 | 1 | 1 | 160 |
-| 90d | 2026-09-27 | 1 | 222 | 13 | 5 | 1 | 252 |
-| last180d | 2026-06-29 | 3 | 382 | 16 | 10 | 2 | 442 |
-| 360d | 2025-12-31 | 3 | 644 | 16 | 13 | 2 | 722 |
-| last720d | 2025-01-05 | 4 | 983 | 17 | 20 | 12 | 2153 |
+| 30d | 2026-11-27 | 0 | 59 | 7 | 0 | 1 | 62 |
+| last60d | 2026-10-28 | 1 | 140 | 10 | 1 | 1 | 160 |
+| 90d | 2026-09-28 | 1 | 219 | 12 | 5 | 1 | 252 |
+| last180d | 2026-06-30 | 3 | 381 | 16 | 10 | 2 | 442 |
+| 360d | 2026-01-01 | 3 | 644 | 16 | 13 | 2 | 722 |
+| last720d | 2025-01-06 | 4 | 983 | 16 | 20 | 12 | 2153 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for reviewdog lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:46:59Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:27:02Z._
