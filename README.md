@@ -14,12 +14,12 @@ x install reviewdog
 
 ## Code insight
 
-Total: **29,346** lines of code across **172** files in the top 5 languages.
+Total: **27,710** lines of code across **173** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 19,846 | 1,862 | 1,977 | 129 |
-| Json | 8,766 | 0 | 0 | 31 |
+| Go | 20,082 | 1,881 | 1,993 | 130 |
+| Json | 6,894 | 0 | 0 | 31 |
 | Sh | 484 | 44 | 48 | 4 |
 | Html | 145 | 4 | 23 | 6 |
 | Protobuf | 59 | 166 | 32 | 2 |
@@ -38,22 +38,22 @@ Total: **29,346** lines of code across **172** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,841 · **Forks**: 522 · **Open issues**: 336 · **Contributors**: 180
+- **Stars**: 9,842 · **Forks**: 524 · **Open issues**: 336 · **Contributors**: 180
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 2505 · **Open PRs**: 18 · **Closed issues**: 218 · **Open issues**: 118 · **Commits**: 6357
+- **Releases**: 47 · **Merged PRs**: 2510 · **Open PRs**: 17 · **Closed issues**: 218 · **Open issues**: 118 · **Commits**: 6371
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 60 | 7 | 0 | 1 | 54 |
-| last60d | 2026-10-29 | 1 | 134 | 9 | 1 | 1 | 137 |
-| 90d | 2026-09-29 | 1 | 219 | 12 | 4 | 1 | 233 |
-| last180d | 2026-07-01 | 3 | 381 | 16 | 10 | 2 | 439 |
-| 360d | 2026-01-02 | 3 | 645 | 16 | 13 | 2 | 722 |
-| last720d | 2025-01-07 | 4 | 983 | 17 | 20 | 12 | 2155 |
+| 30d | 2026-11-29 | 0 | 63 | 7 | 0 | 1 | 0 |
+| last60d | 2026-10-30 | 1 | 137 | 8 | 1 | 1 | 0 |
+| 90d | 2026-09-30 | 1 | 219 | 11 | 3 | 1 | 0 |
+| last180d | 2026-07-02 | 3 | 385 | 15 | 10 | 2 | 0 |
+| 360d | 2026-01-03 | 3 | 650 | 15 | 13 | 2 | 0 |
+| last720d | 2025-01-08 | 4 | 988 | 16 | 20 | 12 | 2167 |
 
 ## Release assets
 
@@ -70,6 +70,14 @@ Total: **29,346** lines of code across **172** files in the top 5 languages.
 | [reviewdog_0.21.3_Windows_i386.tar.gz](https://github.com/reviewdog/reviewdog/releases/download/v0.21.3/reviewdog_0.21.3_Windows_i386.tar.gz) | 4.9 MiB | `native/win/x64` |
 | [reviewdog_0.21.3_Windows_x86_64.tar.gz](https://github.com/reviewdog/reviewdog/releases/download/v0.21.3/reviewdog_0.21.3_Windows_x86_64.tar.gz) | 5.0 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **12** distros on [repology.org](https://repology.org/project/reviewdog). **7** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.21.3` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for reviewdog lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `reviewdog` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -79,4 +87,4 @@ Install metadata for reviewdog lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:27:02Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:05:04Z._
