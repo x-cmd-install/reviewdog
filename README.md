@@ -38,22 +38,22 @@ Total: **27,710** lines of code across **173** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,845 · **Forks**: 527 · **Open issues**: 336 · **Contributors**: 180
+- **Stars**: 9,845 · **Forks**: 529 · **Open issues**: 336 · **Contributors**: 180
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 2512 · **Open PRs**: 20 · **Closed issues**: 218 · **Open issues**: 118 · **Commits**: 6375
+- **Releases**: 47 · **Merged PRs**: 2513 · **Open PRs**: 22 · **Closed issues**: 218 · **Open issues**: 118 · **Commits**: 6377
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 64 | 10 | 0 | 1 | 65 |
-| last60d | 2026-10-31 | 1 | 139 | 10 | 1 | 1 | 148 |
-| 90d | 2026-10-01 | 1 | 220 | 14 | 3 | 1 | 244 |
-| last180d | 2026-07-03 | 3 | 387 | 18 | 10 | 2 | 450 |
-| 360d | 2026-01-04 | 3 | 652 | 18 | 13 | 2 | 733 |
-| last720d | 2025-01-09 | 4 | 990 | 19 | 20 | 12 | 2171 |
+| 30d | 2026-12-01 | 0 | 64 | 12 | 0 | 1 | 66 |
+| last60d | 2026-11-01 | 1 | 139 | 12 | 0 | 1 | 149 |
+| 90d | 2026-10-02 | 1 | 219 | 16 | 3 | 1 | 245 |
+| last180d | 2026-07-04 | 3 | 387 | 20 | 10 | 2 | 451 |
+| 360d | 2026-01-05 | 3 | 652 | 20 | 13 | 2 | 734 |
+| last720d | 2025-01-10 | 4 | 990 | 21 | 20 | 12 | 2173 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for reviewdog lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:10:53Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:18:31Z._
