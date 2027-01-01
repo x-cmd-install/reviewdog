@@ -33,27 +33,27 @@ Total: **27,710** lines of code across **173** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.21.3` (2026-11-07)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2027-01-01
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 9,845 · **Forks**: 529 · **Open issues**: 336 · **Contributors**: 180
+- **Stars**: 9,848 · **Forks**: 530 · **Open issues**: 336 · **Contributors**: 180
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 2513 · **Open PRs**: 22 · **Closed issues**: 218 · **Open issues**: 118 · **Commits**: 6377
+- **Releases**: 47 · **Merged PRs**: 2515 · **Open PRs**: 25 · **Closed issues**: 218 · **Open issues**: 118 · **Commits**: 6381
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 64 | 12 | 0 | 1 | 66 |
-| last60d | 2026-11-01 | 1 | 139 | 12 | 0 | 1 | 149 |
-| 90d | 2026-10-02 | 1 | 219 | 16 | 3 | 1 | 245 |
-| last180d | 2026-07-04 | 3 | 387 | 20 | 10 | 2 | 451 |
-| 360d | 2026-01-05 | 3 | 652 | 20 | 13 | 2 | 734 |
-| last720d | 2025-01-10 | 4 | 990 | 21 | 20 | 12 | 2173 |
+| 30d | 2026-12-02 | 0 | 63 | 14 | 0 | 1 | 68 |
+| last60d | 2026-11-02 | 1 | 138 | 15 | 0 | 1 | 151 |
+| 90d | 2026-10-03 | 1 | 220 | 19 | 2 | 1 | 247 |
+| last180d | 2026-07-05 | 3 | 389 | 23 | 10 | 2 | 453 |
+| 360d | 2026-01-06 | 3 | 654 | 23 | 13 | 2 | 736 |
+| last720d | 2025-01-11 | 4 | 992 | 24 | 20 | 12 | 2175 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for reviewdog lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:18:31Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:39:05Z._
