@@ -1,0 +1,143 @@
+about:
+  description: "🐶 Automated code review tool integrated with any code analysis tools regardless of programming language"
+  license: MIT
+  homepage: https://medium.com/@haya14busa/reviewdog-a-code-review-dog-who-keeps-your-codebase-healthy-d957c471938b#.8xctbaw5u
+  head: 55f7d4a
+  archived: false
+  latestVersion: "v0.21.3"
+  latestRelease: "v0.21.3"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T07:08:26Z
+timeline:
+  created: 2016-10-17
+  lastCommit: 2027-01-02
+  lastVersion: 2026-11-07
+  lastRelease: 2026-11-07
+  lastPrerelease: 
+popularity:
+  star: 9849
+  watcher: 60
+  fork: 530
+  release: 47
+  contributor: 187
+  pullRequest: 2729
+  issue: 336
+language:
+  Go: 652480
+  Shell: 15944
+  HTML: 5536
+  Dockerfile: 803
+totalBytes: 674763
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 0
+    mergedPR: 76
+    openPR: 8
+    closedIssue: 0
+    openIssue: 1
+    commit: 88
+  last60d:
+    since: 2026-11-03
+    release: 1
+    mergedPR: 149
+    openPR: 9
+    closedIssue: 0
+    openIssue: 1
+    commit: 171
+  last90d:
+    since: 2026-10-04
+    release: 1
+    mergedPR: 235
+    openPR: 13
+    closedIssue: 2
+    openIssue: 1
+    commit: 267
+  last180d:
+    since: 2026-07-06
+    release: 3
+    mergedPR: 403
+    openPR: 17
+    closedIssue: 10
+    openIssue: 2
+    commit: 473
+  last360d:
+    since: 2026-01-07
+    release: 3
+    mergedPR: 668
+    openPR: 17
+    closedIssue: 13
+    openIssue: 2
+    commit: 756
+  last720d:
+    since: 2025-01-12
+    release: 4
+    mergedPR: 1007
+    openPR: 18
+    closedIssue: 20
+    openIssue: 12
+    commit: 2214
+total:
+  release: 47
+  mergedPR: 2530
+  openPR: 19
+  closedIssue: 220
+  openIssue: 116
+  commit: 6420
+---
+path: /home/runner/.x-repo/github.com/reviewdog/reviewdog
+collectedAt: 2027-01-02T07:08:28Z
+loc:
+  Go:
+    code: 20513
+    comments: 1901
+    blanks: 2024
+    files: 130
+  Json:
+    code: 6894
+    comments: 0
+    blanks: 0
+    files: 31
+  Sh:
+    code: 484
+    comments: 44
+    blanks: 48
+    files: 4
+  Html:
+    code: 145
+    comments: 4
+    blanks: 23
+    files: 6
+  Protobuf:
+    code: 59
+    comments: 166
+    blanks: 32
+    files: 2
+  Yaml:
+    code: 33
+    comments: 21
+    blanks: 10
+    files: 3
+  Dockerfile:
+    code: 13
+    comments: 0
+    blanks: 5
+    files: 1
+  Markdown:
+    code: 0
+    comments: 1098
+    blanks: 374
+    files: 3
+  Text:
+    code: 0
+    comments: 73
+    blanks: 15
+    files: 18
+total:
+  code: 28402
+  comments: 3326
+  blanks: 2540
+  files: 198
+---
+
+---
