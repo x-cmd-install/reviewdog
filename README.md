@@ -14,11 +14,11 @@ x install reviewdog
 
 ## Code insight
 
-Total: **27,710** lines of code across **173** files in the top 5 languages.
+Total: **28,141** lines of code across **173** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 20,082 | 1,881 | 1,993 | 130 |
+| Go | 20,513 | 1,901 | 2,024 | 130 |
 | Json | 6,894 | 0 | 0 | 31 |
 | Sh | 484 | 44 | 48 | 4 |
 | Html | 145 | 4 | 23 | 6 |
@@ -33,27 +33,27 @@ Total: **27,710** lines of code across **173** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.21.3` (2026-11-07)
-- **Last commit**: 2027-01-01
+- **Last commit**: 2027-01-02
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 9,848 · **Forks**: 530 · **Open issues**: 336 · **Contributors**: 180
+- **Stars**: 9,849 · **Forks**: 530 · **Open issues**: 336 · **Contributors**: 187
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 2515 · **Open PRs**: 25 · **Closed issues**: 218 · **Open issues**: 118 · **Commits**: 6381
+- **Releases**: 47 · **Merged PRs**: 2530 · **Open PRs**: 19 · **Closed issues**: 220 · **Open issues**: 116 · **Commits**: 6420
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 63 | 14 | 0 | 1 | 68 |
-| last60d | 2026-11-02 | 1 | 138 | 15 | 0 | 1 | 151 |
-| 90d | 2026-10-03 | 1 | 220 | 19 | 2 | 1 | 247 |
-| last180d | 2026-07-05 | 3 | 389 | 23 | 10 | 2 | 453 |
-| 360d | 2026-01-06 | 3 | 654 | 23 | 13 | 2 | 736 |
-| last720d | 2025-01-11 | 4 | 992 | 24 | 20 | 12 | 2175 |
+| 30d | 2026-12-03 | 0 | 76 | 8 | 0 | 1 | 88 |
+| last60d | 2026-11-03 | 1 | 149 | 9 | 0 | 1 | 171 |
+| 90d | 2026-10-04 | 1 | 235 | 13 | 2 | 1 | 267 |
+| last180d | 2026-07-06 | 3 | 403 | 17 | 10 | 2 | 473 |
+| 360d | 2026-01-07 | 3 | 668 | 17 | 13 | 2 | 756 |
+| last720d | 2025-01-12 | 4 | 1007 | 18 | 20 | 12 | 2214 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for reviewdog lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:39:05Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:08:49Z._
